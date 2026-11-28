@@ -44,7 +44,7 @@
     sunvox
     # orca-c
 
-    # tola
+    tola
 
     steam
     # scrcpy

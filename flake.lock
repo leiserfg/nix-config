@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795748630,
-        "narHash": "sha256-J1iQ1QMnkFwZFXnlPt2t3Qx7TsGjw08/0L3QMqNt+Wg=",
+        "lastModified": 1795827905,
+        "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "54f903fdaaf5d5720ed36706fe75332af69eb793",
+        "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
         "type": "github"
       },
       "original": {
@@ -31,11 +31,11 @@
         "sokol-tools-bin": "sokol-tools-bin"
       },
       "locked": {
-        "lastModified": 1795768691,
-        "narHash": "sha256-qo/gaWfCsRDYtpvNCde0l+12yxO0ao7TPi0k3TUY+UI=",
+        "lastModified": 1795943834,
+        "narHash": "sha256-UW7r7dGIxx8OXciSqIx8vA+g9qB+O56EzaifTvLn1Ow=",
         "owner": "leiserfg",
         "repo": "leiserfg-overlay",
-        "rev": "ac4c6fb210122104422757f4e7d1a69ee31c3a59",
+        "rev": "79dca104c62b0e45269d7b3884e70d6648b73686",
         "type": "github"
       },
       "original": {
@@ -52,10 +52,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1795747531,
-        "narHash": "sha256-LeMhoQtV2J74MH+QiqPZ5Ng9XU+lTkyjfDTCcM48//U=",
+        "lastModified": 1795905959,
+        "narHash": "sha256-ovZyhU9HFoHQZQZ4A5oYx7pE8ZGLGwjdj247g01esjI=",
         "ref": "refs/heads/main",
-        "rev": "179bc55ced1cf69acfcb58e0dd287c3e2c4e4ffe",
+        "rev": "5087e308d89b5b97be705908b7434aff95f70f3d",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/noctalia-dev/luciole"
@@ -69,10 +69,10 @@
     "nativenif": {
       "flake": false,
       "locked": {
-        "lastModified": 1795187487,
-        "narHash": "sha256-H35kJxbG0L2LphO6L/OTmdW03eKiV6pqv++t/f76KM0=",
+        "lastModified": 1795791679,
+        "narHash": "sha256-hI1QCtnru+jQN/KDROXcwEFAVNTR9+HdRxxClNfCsh4=",
         "ref": "refs/heads/master",
-        "rev": "35c56a553fa000a753f35009c6edf8f0b006c66a",
+        "rev": "1ebff4a817a2f4340da54c64cc07289297ae6a3c",
         "shallow": true,
         "submodules": true,
         "type": "git",
@@ -88,10 +88,10 @@
     "nimony": {
       "flake": false,
       "locked": {
-        "lastModified": 1795721977,
-        "narHash": "sha256-kU2QKnEvZGylT26rOYKus0Aj3ajyroZawpGRFkeWQx0=",
+        "lastModified": 1795875478,
+        "narHash": "sha256-7ueOse7wV1U3W5bgd8PrNqkWG9qQDTAt5Sy6dpu0LHM=",
         "ref": "refs/heads/master",
-        "rev": "9b92d71fe129e135ceffccb2c25ae1f7d5565445",
+        "rev": "c1f4a91fc1acca0a9cda192b6f80e9cafe97d041",
         "shallow": true,
         "submodules": true,
         "type": "git",
@@ -126,10 +126,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795234589,
-        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "lastModified": 1795761588,
+        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
         "ref": "nixos-unstable",
-        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs"
@@ -143,10 +143,10 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1795234589,
-        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "lastModified": 1795761588,
+        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
         "ref": "nixos-unstable",
-        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs"
@@ -161,10 +161,10 @@
     "pytest-language-server": {
       "flake": false,
       "locked": {
-        "lastModified": 1795261430,
-        "narHash": "sha256-Q8Fsxqaf4Wf5wRyBYcZS8bWEn2Na6F7X4W6iloSNreI=",
+        "lastModified": 1795861193,
+        "narHash": "sha256-HLHKA7DU2Uz01a3ab3H3Cll3DMdJPaix9aDjJ2TyFRY=",
         "ref": "refs/heads/master",
-        "rev": "d8d8f29036c47d63c8b0146d55511b791598d2ca",
+        "rev": "0f7ebe2a42f96f848e26019e69d41fb293477ef5",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/bellini666/pytest-language-server"

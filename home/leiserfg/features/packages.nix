@@ -8,6 +8,7 @@
   home.packages = with pkgs; [
     # --- AI & LLM ---
     myPkgs.llama-cpp-vulkan
+    stable-diffusion-cpp-vulkan
     # llama-cpp-vulkan
     (nvtopPackages.amd)
     # --- Development Tools ---
