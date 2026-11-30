@@ -79,7 +79,7 @@
     };
     Service = {
       Type = "exec";
-      ExecStart = "${pkgs.lib.getExe' myPkgs.rbw "rbw-agent"} --no-daemonize";
+      ExecStart = "${pkgs.lib.getExe' pkgs.rbw "rbw-agent"} --no-daemonize";
       Restart = "on-failure";
     };
     Install = {

@@ -99,6 +99,7 @@
     inferno
 
     # --- Media & Graphics ---
+    cameractrls-gtk4
     # zathura
     sioyek
     imv

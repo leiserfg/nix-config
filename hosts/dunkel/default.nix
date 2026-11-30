@@ -27,19 +27,19 @@
 
   networking.hostName = "dunkel";
 
-  systemd.services.set-charge-limit = {
-    description = "Set battery charge limit";
-    after = [ "multi-user.target" ];
-
-    serviceConfig = {
-      Type = "oneshot";
-      ExecStart = "${pkgs.bash}/bin/bash -c 'echo 80 > /sys/class/power_supply/BAT0/charge_control_end_threshold'";
-      RemainAfterExit = true;
-    };
-
-    # This ensures the service runs at startup
-    wantedBy = [ "multi-user.target" ];
-  };
+  # systemd.services.set-charge-limit = {
+  #   description = "Set battery charge limit";
+  #   after = [ "multi-user.target" ];
+  #
+  #   serviceConfig = {
+  #     Type = "oneshot";
+  #     ExecStart = "${pkgs.bash}/bin/bash -c 'echo 80 > /sys/class/power_supply/BAT0/charge_control_end_threshold'";
+  #     RemainAfterExit = true;
+  #   };
+  #
+  #   # This ensures the service runs at startup
+  #   wantedBy = [ "multi-user.target" ];
+  # };
 
   # Osquery service for Fleet MDM
   services.osquery = {
