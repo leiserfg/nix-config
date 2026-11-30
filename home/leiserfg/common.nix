@@ -62,7 +62,7 @@
   };
 
   nix = {
-    package = pkgs.lixPackageSets.stable.lix;
+    # package = pkgs.lixPackageSets.stable.lix;
   };
 
   manual.manpages.enable = false; # Doc framework is broken; so let's stop updating this

@@ -134,3 +134,12 @@ def ruff-nvim [] {
 def awsl [] {
   with-aws { awslogs get -G -S -w (with-aws awslogs groups | lines | input list -f) }
 }
+
+def --env nix-gh [] {
+       let token = (gh auth token | str trim)
+       if ($token | is-empty) {
+           error make { msg: "gh returned an empty token; run
+ `gh auth login` first" }
+       }
+       $env.NIX_CONFIG = $"access-tokens = github.com=($token)"
+}

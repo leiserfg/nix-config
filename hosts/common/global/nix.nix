@@ -9,7 +9,7 @@
   # imports = [ ../../../shared/nix.nix ];
 
   nix = {
-    package = pkgs.lixPackageSets.stable.lix;
+    # package = pkgs.lixPackageSets.stable.lix;
     settings = {
       auto-optimise-store = true;
       warn-dirty = false;
