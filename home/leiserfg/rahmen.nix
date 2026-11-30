@@ -44,11 +44,14 @@
     sunvox
     # orca-c
 
-    tola
-
     steam
     # scrcpy
-    # llama-cpp-vulkan
+
+    # ghidra-bin
+    # jadx
+
+    rclone
+    # rclone-ui
   ];
 
   # home.sessionVariables = {

@@ -9,7 +9,7 @@
     # --- AI & LLM ---
     # myPkgs.llama-cpp-vulkan
     stable-diffusion-cpp-vulkan
-    # llama-cpp-vulkan
+    llama-cpp-vulkan
     (nvtopPackages.amd)
     # --- Development Tools ---
     gcc
