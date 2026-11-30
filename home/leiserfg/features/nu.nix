@@ -30,8 +30,6 @@
         fg = "job unfreeze";
         vi = "nvim";
         vim = "nvim";
-        awsl = "awslogs get -G -S -w (awslogs groups | lines | input list -f)";
-        ruff-nvim = "ruff check --output-format=concise | nvim +copen -q -";
       };
 
       plugins = [

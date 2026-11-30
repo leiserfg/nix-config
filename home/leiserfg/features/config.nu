@@ -126,3 +126,11 @@ def tf [] {
        http get --raw $url | save --force $files_path
 }
 
+
+def ruff-nvim [] {
+  ruff check --output-format=concise | nvim +copen -q -
+}
+
+def awsl [] {
+  with-aws { awslogs get -G -S -w (with-aws awslogs groups | lines | input list -f) }
+}

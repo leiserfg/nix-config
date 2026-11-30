@@ -32,13 +32,13 @@
     # poetry
     # blender-hip
     # gamescope
-    # godot
+    godot
+
     # mindustry-wayland
     # nushell
     # ghostty
     # audacity
     ddcutil
-
     # playwright-test
     # anki
     sunvox

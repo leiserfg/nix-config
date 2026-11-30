@@ -65,12 +65,9 @@
     package = pkgs.lixPackageSets.stable.lix;
   };
 
-  home.shell = {
-    # Let's make bash silly
-    # enableBashIntegration = false;
-  };
-
   manual.manpages.enable = false; # Doc framework is broken; so let's stop updating this
 
+  # We are in unstable, so we don't care
+  home.enableNixpkgsReleaseCheck = false;
 
 }

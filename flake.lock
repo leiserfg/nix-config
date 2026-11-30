@@ -31,11 +31,11 @@
         "sokol-tools-bin": "sokol-tools-bin"
       },
       "locked": {
-        "lastModified": 1795943834,
-        "narHash": "sha256-UW7r7dGIxx8OXciSqIx8vA+g9qB+O56EzaifTvLn1Ow=",
+        "lastModified": 1795948851,
+        "narHash": "sha256-eSzc1iCGRAPs2wFlJm07etmStIkvQpz015pyUbSr7jM=",
         "owner": "leiserfg",
         "repo": "leiserfg-overlay",
-        "rev": "79dca104c62b0e45269d7b3884e70d6648b73686",
+        "rev": "e1026ab4bccc0816765a6141f5ac5ace3fb00064",
         "type": "github"
       },
       "original": {
@@ -52,10 +52,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1795905959,
-        "narHash": "sha256-ovZyhU9HFoHQZQZ4A5oYx7pE8ZGLGwjdj247g01esjI=",
+        "lastModified": 1795931367,
+        "narHash": "sha256-G4dF/ndwsFt8TBpac3dhiLXmvchSLPc/2wUVuexZqmo=",
         "ref": "refs/heads/main",
-        "rev": "5087e308d89b5b97be705908b7434aff95f70f3d",
+        "rev": "4a148596c035fac559b1e0e46ca52ed1a1e98dae",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/noctalia-dev/luciole"
