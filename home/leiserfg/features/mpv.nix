@@ -3,6 +3,9 @@
 #   shaders_dir = "${pkgs.mpv-shim-default-shaders}/share/mpv-shim-default-shaders/shaders";
 # in
 {
+  home.packages = [
+    pkgs.python314Packages.subliminal
+  ];
   programs.mpv = {
     enable = true;
     scripts = with pkgs.mpvScripts; [

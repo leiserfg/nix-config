@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795827905,
-        "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
+        "lastModified": 1796309565,
+        "narHash": "sha256-iWVYnOfaPAyAwOsmObU2mZxdvAm70yruQ+hnThl5syw=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
+        "rev": "782454e2b534532bf0dfbd23227cd9c98a7a7f28",
         "type": "github"
       },
       "original": {
@@ -31,11 +31,11 @@
         "sokol-tools-bin": "sokol-tools-bin"
       },
       "locked": {
-        "lastModified": 1796071058,
-        "narHash": "sha256-Hz4MA8ZNtvpKM03n13SM/gfy+G6Nv8/W/B41s5m2aXY=",
+        "lastModified": 1796371415,
+        "narHash": "sha256-MEnN1h1aYjCtR52Tjld3itK8hf0WwRgPTIC/aLpzE+k=",
         "owner": "leiserfg",
         "repo": "leiserfg-overlay",
-        "rev": "e44c42dee9825176eef42b5c2ab3cc2c8916c366",
+        "rev": "f4983216dcb5d0c18b546c8d38e35602281687e5",
         "type": "github"
       },
       "original": {
@@ -52,10 +52,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796066263,
-        "narHash": "sha256-9TEP+jaVLcuU+w/3wOyfYvJjeR4WQrrcjnu41C+FgJo=",
+        "lastModified": 1796349746,
+        "narHash": "sha256-8qRaWb6zlTNtE8VqUDfF4P7pDaUX28mzwXPzgXFaDt4=",
         "ref": "refs/heads/main",
-        "rev": "e71d5fd8811ce96d6d14628bdba4526d2682282b",
+        "rev": "0c276c85a07aad54c3bae41800bb303b201f97b0",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/noctalia-dev/luciole"
@@ -69,10 +69,10 @@
     "nativenif": {
       "flake": false,
       "locked": {
-        "lastModified": 1795791679,
-        "narHash": "sha256-hI1QCtnru+jQN/KDROXcwEFAVNTR9+HdRxxClNfCsh4=",
+        "lastModified": 1796370868,
+        "narHash": "sha256-+bnFtdU6cYva3VlpGsJkYvqY8Ky06FBzgSD3B7DhQSw=",
         "ref": "refs/heads/master",
-        "rev": "1ebff4a817a2f4340da54c64cc07289297ae6a3c",
+        "rev": "d0525c6123d40cd47da89eebf5718268e46e1a3f",
         "shallow": true,
         "submodules": true,
         "type": "git",
@@ -88,10 +88,10 @@
     "nimony": {
       "flake": false,
       "locked": {
-        "lastModified": 1795875478,
-        "narHash": "sha256-7ueOse7wV1U3W5bgd8PrNqkWG9qQDTAt5Sy6dpu0LHM=",
+        "lastModified": 1796370649,
+        "narHash": "sha256-POZ/3IgFCpwfyO50Gf0qiOwyutaalgzOQ4NM6kb9rbc=",
         "ref": "refs/heads/master",
-        "rev": "c1f4a91fc1acca0a9cda192b6f80e9cafe97d041",
+        "rev": "ac5ae5fd05c74d74d96bc5e7f639f7253a63e447",
         "shallow": true,
         "submodules": true,
         "type": "git",
@@ -111,11 +111,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795958226,
-        "narHash": "sha256-cwreYPsXjb0jPbE1BJAugOc+xXi4UfH6U3WLJJ3NBdU=",
+        "lastModified": 1796139414,
+        "narHash": "sha256-StunNPOxevK93m78TUXd9/29ICxojoQiyM+wOK4g+wo=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
-        "rev": "ea392e95934155edf72f1caece1d6ba4d05cbcbb",
+        "rev": "274a526859231d19c0de183ffb3b97857461b6c8",
         "type": "github"
       },
       "original": {
@@ -126,10 +126,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795761588,
-        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "ref": "nixos-unstable",
-        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs"
@@ -143,10 +143,10 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1795911899,
-        "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "ref": "nixos-unstable",
-        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs"

@@ -4,4 +4,5 @@
   # List your module files here
   # hypridle-module = import ./hypridle.nix;
   agentic-skills = import ./agentic-skills.nix;
+  llama-cpp-server = import ./llama-cpp-server.nix;
 }

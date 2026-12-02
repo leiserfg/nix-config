@@ -17,6 +17,7 @@
     ./features/nu.nix
     ./features/cmds.nix
     ./features/mpv.nix
+    ./features/llama-cpp-server.nix
     ./features/git.nix
     ./features/kitty.nix
     ./features/fontconfig.nix

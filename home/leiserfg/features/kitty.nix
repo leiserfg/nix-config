@@ -42,6 +42,10 @@
       cursor_trail_decay = "0.1 0.3";
       cursor_trail_start_threshold = 1;
 
+      pixel_scroll = "yes";
+      momentum_scroll = 0.96;
+      touch_scroll_multiplier = 1.0;
+
       foreground = "#35243c";
       background = "#fcfdf1";
       cursor = "#35243c";

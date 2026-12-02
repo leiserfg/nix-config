@@ -47,8 +47,9 @@
     steam
     # scrcpy
 
-    # ghidra-bin
-    # jadx
+    ghidra-bin
+    jadx
+    apktool
 
     rclone
     # rclone-ui

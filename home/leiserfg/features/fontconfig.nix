@@ -18,6 +18,7 @@
   home.packages = [
     pkgs.twitter-color-emoji
     (pkgs.iosevka-bin.override { variant = "SGr-IosevkaTermSS15"; })
+        pkgs.monaspace
     #     (
     # (pkgs.iosevka.override {
     #   set = "TermSS15";
