@@ -96,7 +96,13 @@
       dial-nvim
       fzf-lua
       gitlinker-nvim
-    ];
+
+    ] ++ map
+      (name: pkgs.vimUtils.buildVimPlugin {
+        name = name;
+        src = inputs.${name};
+      })
+      (builtins.filter (name: builtins.match "nvim-.*" name != null) (builtins.attrNames inputs));
 
     # Point to your init.lua configuration file
     initLua = # lua

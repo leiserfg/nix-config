@@ -19,7 +19,7 @@
   qt = {
     enable = true;
     platformTheme = {
-      name = "gtk3";
+      name = "xdgdesktopportal";
     };
   };
 

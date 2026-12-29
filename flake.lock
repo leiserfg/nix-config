@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796309565,
-        "narHash": "sha256-iWVYnOfaPAyAwOsmObU2mZxdvAm70yruQ+hnThl5syw=",
+        "lastModified": 1798514847,
+        "narHash": "sha256-3JEi7V0iguDOFAt252uRymEme2RdtOt9zOkLywt3ktw=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "782454e2b534532bf0dfbd23227cd9c98a7a7f28",
+        "rev": "eb92f53d53ba13dfb5066c8441e845a808005fd5",
         "type": "github"
       },
       "original": {
@@ -31,11 +31,11 @@
         "sokol-tools-bin": "sokol-tools-bin"
       },
       "locked": {
-        "lastModified": 1796371415,
-        "narHash": "sha256-MEnN1h1aYjCtR52Tjld3itK8hf0WwRgPTIC/aLpzE+k=",
+        "lastModified": 1798528447,
+        "narHash": "sha256-AYsBEHAe/+oyRIHnLWLCgY5MQOo+RG+2kSPG1Yr1Vvg=",
         "owner": "leiserfg",
         "repo": "leiserfg-overlay",
-        "rev": "f4983216dcb5d0c18b546c8d38e35602281687e5",
+        "rev": "09587dd166560b111d2aeb36f45affa9e24aa736",
         "type": "github"
       },
       "original": {
@@ -52,10 +52,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796349746,
-        "narHash": "sha256-8qRaWb6zlTNtE8VqUDfF4P7pDaUX28mzwXPzgXFaDt4=",
+        "lastModified": 1798147730,
+        "narHash": "sha256-kaAXKUAAtqNYkIb3HJeMvbA5V65EkLpBl/z9vE4rkoo=",
         "ref": "refs/heads/main",
-        "rev": "0c276c85a07aad54c3bae41800bb303b201f97b0",
+        "rev": "a464c8ffe9d1814eccd499f53a93901bef4ddc02",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/noctalia-dev/luciole"
@@ -69,10 +69,10 @@
     "nativenif": {
       "flake": false,
       "locked": {
-        "lastModified": 1796370868,
-        "narHash": "sha256-+bnFtdU6cYva3VlpGsJkYvqY8Ky06FBzgSD3B7DhQSw=",
+        "lastModified": 1797589628,
+        "narHash": "sha256-jPMOhoPxQlGhjZG2B4H2XpWl4O1l9e7LXno5XVQsPj4=",
         "ref": "refs/heads/master",
-        "rev": "d0525c6123d40cd47da89eebf5718268e46e1a3f",
+        "rev": "29e86f2fe062193dbc6c4c61cb7e55ae027abdce",
         "shallow": true,
         "submodules": true,
         "type": "git",
@@ -88,10 +88,10 @@
     "nimony": {
       "flake": false,
       "locked": {
-        "lastModified": 1796370649,
-        "narHash": "sha256-POZ/3IgFCpwfyO50Gf0qiOwyutaalgzOQ4NM6kb9rbc=",
+        "lastModified": 1798157459,
+        "narHash": "sha256-wLM3s/aT7JikGNKa/MPUbxDNJUiMPz92Y17hzCm31S4=",
         "ref": "refs/heads/master",
-        "rev": "ac5ae5fd05c74d74d96bc5e7f639f7253a63e447",
+        "rev": "57a2d7d38247e7988128859d4c50f41fa08df27f",
         "shallow": true,
         "submodules": true,
         "type": "git",
@@ -111,11 +111,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796139414,
-        "narHash": "sha256-StunNPOxevK93m78TUXd9/29ICxojoQiyM+wOK4g+wo=",
+        "lastModified": 1798530607,
+        "narHash": "sha256-NdaCwYweILoRB5oQ0moIzKQt8jEG8iz5RITKekndzqk=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
-        "rev": "274a526859231d19c0de183ffb3b97857461b6c8",
+        "rev": "d53962be76d4a0852b24401eb6c65904cfb3b7fb",
         "type": "github"
       },
       "original": {
@@ -126,10 +126,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "ref": "nixos-unstable",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs"
@@ -143,10 +143,10 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1798271609,
+        "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
         "ref": "nixos-unstable",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "08188e72276848880a783b2a36619fe3766f3173",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs"
@@ -158,13 +158,29 @@
         "url": "https://github.com/NixOS/nixpkgs"
       }
     },
+    "nvim-jiejie": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797692991,
+        "narHash": "sha256-LGEIkhy9sQch9umUi4KGhhlqpOphitAlx1ZYB0C4NiM=",
+        "owner": "jceb",
+        "repo": "jiejie.nvim",
+        "rev": "39277e0a0b7644624e24fa44af45bf54c2655568",
+        "type": "github"
+      },
+      "original": {
+        "owner": "jceb",
+        "repo": "jiejie.nvim",
+        "type": "github"
+      }
+    },
     "pytest-language-server": {
       "flake": false,
       "locked": {
-        "lastModified": 1795861193,
-        "narHash": "sha256-HLHKA7DU2Uz01a3ab3H3Cll3DMdJPaix9aDjJ2TyFRY=",
+        "lastModified": 1797677669,
+        "narHash": "sha256-Z/B4ULQOHVj5oTd5U2LoQ4q6WgaDV1cvUiViWVPvcho=",
         "ref": "refs/heads/master",
-        "rev": "0f7ebe2a42f96f848e26019e69d41fb293477ef5",
+        "rev": "6ac62a919e2d6e62d15d84d5cf96f972e1346e03",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/bellini666/pytest-language-server"
@@ -178,10 +194,10 @@
     "raddebugger": {
       "flake": false,
       "locked": {
-        "lastModified": 1793812827,
-        "narHash": "sha256-fmFGAI2MCvvWAJ1GgmQ3rZOw5ocU+FzRpYSQeUH/z0o=",
+        "lastModified": 1797619858,
+        "narHash": "sha256-uC3PjxgEe/XrVn73+q2SOQElQ+C6i62ybBXhyegfjlc=",
         "ref": "refs/heads/master",
-        "rev": "5b0d5f67a46af5fffa52322e95a116dabf393103",
+        "rev": "d33d0a496648feb97f7fcfcdb75ea2b8be0d61be",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/EpicGames/raddebugger"
@@ -197,7 +213,8 @@
         "home-manager": "home-manager",
         "leiserfg-overlay": "leiserfg-overlay",
         "nixos-hardware": "nixos-hardware",
-        "nixpkgs": "nixpkgs_2"
+        "nixpkgs": "nixpkgs_2",
+        "nvim-jiejie": "nvim-jiejie"
       }
     },
     "sokol-tools-bin": {

@@ -3,8 +3,7 @@
   services.llama-cpp-server = {
     enable = true;
     package = myPkgs.llama-cpp-vulkan;
-    presets.sections."Qwen4-35B-A3B" = {
-      hf = "Qwen4-35B-A3B:UD-IQ2_XXS";
+    presets.sections."unsloth/Qwen4-35B-A3B-GGUF:IQ2_XXS" = {
       load-mode = "mmap";
       lazy-mode = "on";
       override-tensor = "per_layer_token_embd=CPU";
@@ -12,6 +11,7 @@
       top-p = 0.95;
       top-k = 20;
       min-p = 0.1;
+      spec-draft-n-max = 2;
     };
   };
 }

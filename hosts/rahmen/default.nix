@@ -38,23 +38,23 @@
     '';
   };
 
-  systemd.services.set-charge-limit = {
-    description = "Set battery charge limit";
-    after = [ "multi-user.target" ];
-
-    script = ''
-      echo 60 > /sys/class/power_supply/BAT1/charge_control_start_threshold
-      echo 80 > /sys/class/power_supply/BAT1/charge_control_end_threshold
-    '';
-
-    serviceConfig = {
-      Type = "oneshot";
-      RemainAfterExit = true;
-    };
-
-    # This ensures the service runs at startup
-    wantedBy = [ "multi-user.target" ];
-  };
+  # systemd.services.set-charge-limit = {
+  #   description = "Set battery charge limit";
+  #   after = [ "multi-user.target" ];
+  #
+  #   script = ''
+  #     echo 60 > /sys/class/power_supply/BAT1/charge_control_start_threshold
+  #     echo 80 > /sys/class/power_supply/BAT1/charge_control_end_threshold
+  #   '';
+  #
+  #   serviceConfig = {
+  #     Type = "oneshot";
+  #     RemainAfterExit = true;
+  #   };
+  #
+  #   # This ensures the service runs at startup
+  #   wantedBy = [ "multi-user.target" ];
+  # };
 
   environment.systemPackages = [ ];
 }

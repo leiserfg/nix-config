@@ -143,3 +143,144 @@ def --env nix-gh [] {
        }
        $env.NIX_CONFIG = $"access-tokens = github.com=($token)"
 }
+
+# Sync Android app internal data (/data/data/<app_id>), /sdcard/Android/media/<app_id>, and 5s logcat.
+# Usage:
+#   adb-app-sync pull [src_serial] [work_dir]
+#   adb-app-sync push [dst_serial] <app_id> [work_dir]
+#   adb-app-sync push <app_id> [work_dir]
+def adb-app-sync [
+  action: string # "pull" or "push"
+  arg1?: string  # pull: [src_serial] | push: [dst_serial] or <app_id>
+  arg2?: string  # pull: [work_dir]   | push: <app_id> or [work_dir]
+  arg3?: path    # push: [work_dir] when both <dst_serial> and <app_id> are given
+] {
+  let resolve_target = {|serial|
+    if ($serial | is-not-empty) {
+      ^adb -s $serial get-state | ignore
+      { args: ["-s", $serial], label: $serial }
+    } else {
+      let devices = (
+        ^adb devices
+        | lines
+        | skip 1
+        | parse "{id}\t{state}"
+        | where state == "device"
+        | get id
+      )
+      match ($devices | length) {
+        0 => { error make { msg: "No connected ADB devices found." } }
+        1 => { { args: [], label: $"($devices.0) auto" } }
+        _ => { error make { msg: $"Multiple ADB devices connected (($devices | str join ', ')). Pass a serial explicitly." } }
+      }
+    }
+  }
+
+  let capture_logcat = {|adb_args, out_file|
+    do { ^timeout 5s adb ...$adb_args logcat | save --force $out_file } | complete | ignore
+  }
+
+  match $action {
+    "pull" => {
+      let base_dir = ($arg2 | default ($env.WORK_DIR? | default $env.PWD))
+      let target = (do $resolve_target $arg1)
+
+      let packages = (
+        ^adb ...$target.args shell pm list packages -3
+        | lines
+        | each { str trim | str replace --regex '^package:' '' }
+        | where { is-not-empty }
+        | uniq
+        | sort
+      )
+      if ($packages | is-empty) {
+        error make { msg: $"No third-party packages found on ($target.label)." }
+      }
+
+      let app_id = ($packages | input list --fuzzy $"Select app \(($target.label)\)")
+      if ($app_id | is-empty) {
+        error make { msg: "No app selected; aborting." }
+      }
+
+      let app_dir = ($base_dir | path join $app_id)
+      let media_dir = ($app_dir | path join "media")
+      let archive = ($app_dir | path join "data.tar")
+      mkdir $app_dir
+
+      print $"Force-stopping ($app_id) on ($target.label)..."
+      ^adb ...$target.args shell am force-stop $app_id
+
+      print $"Pulling /data/data/($app_id) to ($archive)..."
+      ^adb ...$target.args exec-out run-as $app_id tar -cf - $"--exclude=($app_id)/files/sockets" -C /data/data/ $app_id
+      | save --raw --force $archive
+
+      let remote_media = $"/sdcard/Android/media/($app_id)"
+      let has_media = (do { ^adb ...$target.args shell $"[ -d '($remote_media)' ]" } | complete).exit_code == 0
+      if $has_media {
+        print $"Pulling ($remote_media) to ($media_dir)..."
+        mkdir $media_dir
+        ^adb ...$target.args pull -a $"($remote_media)/." $"($media_dir)/"
+      } else {
+        print $"No ($remote_media) directory found on ($target.label); skipping media pull."
+      }
+
+      let logcat_file = ($app_dir | path join "logcat.txt")
+      print $"Capturing 5s of logcat to ($logcat_file)..."
+      do $capture_logcat $target.args $logcat_file
+
+      print $"Done. Saved to: ($app_dir)"
+    }
+
+    "push" => {
+      if ($arg1 | is-empty) {
+        error make { msg: "Usage: adb-app-sync push [dst_serial] <app_id> [work_dir]" }
+      }
+
+      let parsed = if ($arg2 | is-not-empty) and not ($arg2 | str starts-with "/") and not ($arg2 | str starts-with "./") {
+        { dst_serial: $arg1, app_id: $arg2, work_dir: $arg3 }
+      } else {
+        { dst_serial: null, app_id: $arg1, work_dir: $arg2 }
+      }
+
+      let base_dir = ($parsed.work_dir | default ($env.WORK_DIR? | default $env.PWD))
+      let app_dir = ($base_dir | path join $parsed.app_id)
+      let archive = ($app_dir | path join "data.tar")
+      let media_dir = ($app_dir | path join "media")
+
+      if not ($archive | path exists) {
+        error make { msg: $"Archive not found at '($archive)'" }
+      }
+
+      let target = (do $resolve_target $parsed.dst_serial)
+
+      print $"Force-stopping ($parsed.app_id) on ($target.label)..."
+      ^adb ...$target.args shell am force-stop $parsed.app_id
+
+      print $"Restoring ($archive) into ($parsed.app_id) on ($target.label)..."
+      open --raw $archive
+      | ^adb ...$target.args exec-out run-as $parsed.app_id tar -xf - --no-same-owner -C /data/data/
+
+      if ($media_dir | path exists) {
+        let remote_media = $"/sdcard/Android/media/($parsed.app_id)"
+        print $"Pushing ($media_dir) to ($remote_media)..."
+        ^adb ...$target.args shell $"mkdir -p '($remote_media)'"
+        ^adb ...$target.args push $"($media_dir)/." $"($remote_media)/"
+      } else {
+        print $"No local ($media_dir) folder; skipping media push."
+      }
+
+      let logcat_file = ($app_dir | path join "restore_logcat.txt")
+      print $"Launching ($parsed.app_id) and capturing 5s of logcat to ($logcat_file)..."
+      do {
+        ^adb ...$target.args shell monkey -p $parsed.app_id -c android.intent.category.LAUNCHER 1
+      } | complete | ignore
+      do $capture_logcat $target.args $logcat_file
+
+      print $"Done. Restored from: ($app_dir)"
+    }
+
+    _ => {
+      error make { msg: $"Unknown action '($action)'. Expected 'pull' or 'push'." }
+    }
+  }
+}

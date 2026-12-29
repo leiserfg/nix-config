@@ -36,8 +36,11 @@
     dbus.implementation = "broker";
     upower.enable = true;
 
+    # watt.enable = true;
     tuned.enable = true;
-    tlp.enable = false;
+
+    power-profiles-daemon.enable = lib.mkForce false;
+    tlp.enable = lib.mkForce false;
 
     keyd = {
       enable = true;

@@ -93,7 +93,7 @@
     p7zip
     d-spy
     clinfo
-    nix-du
+    # nix-du
     nix-tree
     flamegraph
     inferno
@@ -102,26 +102,25 @@
     # zathura
     sioyek
     imv
-    jamesdsp
     krita
     # vtracer
     inkscape
     ffmpeg
+    ffsubsync
     kitty-img
     material-symbols
     # noto-fonts-color-emoji
     noto-fonts-cjk-sans
     qpwgraph
     scrcpy
-    guvcview
-    unzip
-    yadm
 
     # --- Fonts ---
     nerd-fonts.symbols-only
 
     # --- Audio ---
     pwvucontrol
+    audacity
+    jamesdsp
 
     # --- Documents ---
     pandoc
@@ -137,7 +136,6 @@
     wtype
     # voxtype-vulkan
     steam-run
-    glib
     jq
     handlr-regex
 
@@ -145,9 +143,8 @@
 
     # mosh
     uiua
-    noctalia
-    myPkgs.nimony
-    myPkgs.nativenif
+    # myPkgs.nimony
+    # myPkgs.nativenif
     nim
     comma
   ];

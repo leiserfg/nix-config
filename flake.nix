@@ -19,6 +19,11 @@
 
       leiserfg-overlay.url = "github:leiserfg/leiserfg-overlay";
 
+      nvim-jiejie = {
+        url = "github:jceb/jiejie.nvim";
+        flake = false;
+      };
+
       # blender.url = "github:edolstra/nix-warez?dir=blender";
       # blender.inputs.nixpkgs.follows = "nixpkgs";
 

@@ -1,6 +1,5 @@
 { myPkgs, ... }:
 {
-
   programs.kitty = {
     enable = true;
     package = myPkgs.kitty;
