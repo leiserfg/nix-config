@@ -1,8 +1,8 @@
-{ myPkgs, ... }:
+{ myPkgs, pkgs, ... }:
 {
   services.llama-cpp-server = {
     enable = true;
-    package = myPkgs.llama-cpp-vulkan;
+    package = pkgs.llama-cpp-vulkan;
     presets.sections."unsloth/Qwen4-35B-A3B-GGUF:IQ2_XXS" = {
       load-mode = "mmap";
       lazy-mode = "on";
