@@ -143,8 +143,7 @@
 
     # mosh
     uiua
-    # myPkgs.nimony
-    # myPkgs.nativenif
+    myPkgs.nimony
     nim
     comma
   ];

@@ -12,7 +12,7 @@
     };
 
     devenv = {
-      enable = false;
+      enable = true;
     };
 
     fzf = {

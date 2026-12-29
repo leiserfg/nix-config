@@ -5,7 +5,7 @@
 }:
 {
   home.packages = [
-    myPkgs.luciole
+    pkgs.luciole
     pkgs.tree
   ];
   home.file.".local/share/luciole/scripts/send-to-telegram".source =
@@ -14,7 +14,7 @@
     '';
 
   xdg.portal = {
-    extraPortals = [ myPkgs.luciole ];
+    extraPortals = [ pkgs.luciole ];
     config.common = {
       "org.freedesktop.impl.portal.FileChooser" = [
         "luciole"
